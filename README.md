@@ -18,7 +18,7 @@ O pacote ainda não está no Packagist. Aponte o Composer para o repositório no
 
 ```bash
 composer config repositories.abacatepay vcs https://github.com/OlverTech/abacatepay-php
-composer require olvertech/abacatepay-php:dev-main
+composer require olvertech/abacatepay-php:^0.1
 ```
 
 O repositório é privado, então o Composer precisa de um token do GitHub com leitura nele. No servidor, na CI ou no Docker, passe o token pela variável `COMPOSER_AUTH` e nunca o grave no repositório:
@@ -27,7 +27,7 @@ O repositório é privado, então o Composer precisa de um token do GitHub com l
 export COMPOSER_AUTH='{"github-oauth":{"github.com":"SEU_TOKEN"}}'
 ```
 
-Ainda não há versão marcada. O `composer.lock` guarda o commit exato instalado, então nada muda até você rodar `composer update`.
+Enquanto a versão for `0.x`, uma mudança incompatível sobe o segundo número: `^0.1` recebe só as correções da `0.1`.
 
 ## Começo rápido
 
